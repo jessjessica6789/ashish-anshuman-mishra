@@ -16,7 +16,7 @@ EMPEROR_NAME = "Ashish Anshuman Mishra"
 PHONE_RAW = "919827060887"
 PHONE_DISPLAY = "+91 9827060887"
 VIP_COUPON = "VIP150EMPIRE"
-PORTRAIT_SOURCE = "/storage/emulated/0/Pictures/file_0000000017848208af0b6e28ceba741f.png"
+PORTRAIT_SOURCE = "portrait.png"
 OUTPUT_DIR = "dist"
 
 KINGDOMS = [
