@@ -34,6 +34,9 @@ jobs:
       - name: Add Google Search Console Verification
         run: python3 google_verify.py
 
+      - name: Keep Imperial Portrait Still
+        run: python3 portrait_still.py
+
       - name: Deploy to Cloudflare Pages
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
