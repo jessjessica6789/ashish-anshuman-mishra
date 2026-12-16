@@ -3,8 +3,10 @@ import re
 
 css = """
 /* FIXED IMPERIAL PORTRAIT — ORIGINAL PHOTO PRESERVED */
+/* STATIC THRONE — NO ROTATION */
+.throne, .throne:before, .throne img { animation: none !important; transition: none !important; transform: none !important; rotate: none !important; }
 img[src*="portrait"], img[src*="emperor"],
-.portrait, .emperor-portrait, #portrait,
+.portrait, .emperor-portrait, #portrait, .throne, .throne:before,
 .portrait img, .emperor-portrait img, #portrait img {
   animation: none !important;
   transition: none !important;
