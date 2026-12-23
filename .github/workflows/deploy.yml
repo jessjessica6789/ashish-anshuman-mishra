@@ -52,6 +52,9 @@ jobs:
           fi
           printf '%s' "$GROQ_API_KEY" | npx --yes wrangler@4 pages secret put GROQ_API_KEY --project-name=ashish-anshuman-mishra
 
+      - name: Generate Royal Empire pSEO pages
+        run: python3 imperial_pseo.py
+
       - name: Deploy to Cloudflare Pages
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
