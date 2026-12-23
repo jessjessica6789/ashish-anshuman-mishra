@@ -2,6 +2,9 @@ name: Deploy Imperial Digital Command Center
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - main
 
 permissions:
   contents: read
